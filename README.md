@@ -60,6 +60,14 @@ end
   Display panel or in `monitors.lua` first.
 - A combination without a saved layout falls back to your own rules in
   `monitors.lua`.
+- Omarchy's Display panel also remembers a position and scale for each
+  display on its own, and applies them after `monitors.lua`. Those would
+  undo a saved layout, such as the laptop panel going back to where it sat
+  beside another monitor, overlapping the one plugged in now. So while a
+  saved layout matches, the panel's remembered choices are switched off, as
+  `omarchy_monitor_panel_settings = false` would, and `GDK_SCALE` follows the
+  layout's lowest scale the way the panel would set it. For a combination
+  without a saved layout, the panel's choices apply as before.
 - A `monitors.lua` that is a symlink (dotfiles) is written in place and stays
   a symlink.
 

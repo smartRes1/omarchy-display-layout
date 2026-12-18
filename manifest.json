@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "smartres1.display-layout",
   "name": "Display Layout",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "smartRes1",
   "description": "Arrange the displays with the mouse and keep one layout per combination of connected displays",
   "kinds": [
